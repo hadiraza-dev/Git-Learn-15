@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+nav{
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img{
+    height: 80px;
+  padding: 20px;
+}
+
+.links{
+   display: flex;
+   flex-direction: row; 
+   gap: 7px;
+   
+}
+select{
+    
+    border: none;
+    border-radius: 5px;
+    padding-inline: 5px;
+    padding-block: 5px;
+}
+a{
+    text-decoration: none;
+   margin-left: 10px;
+
+}
